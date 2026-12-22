@@ -7,14 +7,15 @@ class CalculatorServiceTest {
 
     @Test
     void shouldReturnSumOfTwoNumbers() {
-
-        // Arrange: Khởi tạo đối tượng
         CalculatorService calculator = new CalculatorService();
-
-        // Act: Gọi chức năng cần kiểm tra
         int result = calculator.add(5, 3);
-
-        // Assert: Kiểm tra kết quả
         assertEquals(8, result);
+    }
+
+    @Test
+    void shouldReturnQuotientOfTwoNumbers() {
+        CalculatorService calculator = new CalculatorService();
+        int result = calculator.divide(10, 2);
+        assertEquals(5, result);
     }
 }
